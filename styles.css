@@ -225,3 +225,6 @@ body{background:radial-gradient(ellipse at 55% -10%,#28104a 0,transparent 42%),#
   .panel, .balance-card, .stat-card { min-width:0 !important; max-width:100% !important; }
   .mint-mini, .mint-row { width:100% !important; min-width:0 !important; }
 }
+
+/* Nexus QR bridge scanner panel */
+.scanner-panel{max-width:760px;margin:0 auto}.scanner-status{font:11px var(--mono);color:#9cb9ff;padding:12px 0 18px;line-height:1.7}.scanner-panel video{display:block;width:100%;max-width:560px;min-height:220px;max-height:420px;object-fit:cover;margin:0 auto;border:1px solid #354767;border-radius:16px;background:#050811}.scanner-actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.scanner-result{border:1px solid #6c43a0;background:#170d25;border-radius:14px;padding:16px;color:#e5c8ff;font-size:12px;line-height:1.8}.upload-qr{display:inline-flex;align-items:center;justify-content:center}.scanner-panel .subtle-note{line-height:1.8}
