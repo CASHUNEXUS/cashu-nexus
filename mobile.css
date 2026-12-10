@@ -101,3 +101,5 @@
   #authScreen .launch-promo, #authScreen .auth-card { padding:15px 12px !important; }
   #authScreen .promo-features > div { padding:7px !important; }
 }
+
+@media(max-width:760px){.scanner-actions{display:grid;grid-template-columns:1fr}.scanner-actions>*{width:100%;min-height:46px}.scanner-panel video{min-height:180px}}
